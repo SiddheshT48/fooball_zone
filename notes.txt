@@ -2,3 +2,6 @@ to terminal
 curl -v out.json http://www.example.com/index.html
 to json file
 curl -o out.json http://www.example.com/index.html
+
+...
+the output of the get api can be found at out.json
