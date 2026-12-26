@@ -2,7 +2,7 @@ target/
 .idea/
 *.iml
 .env
-
+.json
 # Compiled class file
 *.class
 
